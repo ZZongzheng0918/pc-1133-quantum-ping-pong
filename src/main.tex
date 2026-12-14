@@ -1,0 +1,134 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{lmodern,microtype,graphicx,xcolor,booktabs,fancyhdr}
+\usepackage[a4paper,hmargin=27mm,top=25mm,bottom=25mm,headheight=14pt,headsep=9mm]{geometry}
+\definecolor{ink}{RGB}{21,40,67}
+\definecolor{teal}{RGB}{0,101,104}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal,
+pdftitle={Localized waves without instantaneous eigenstates},pdfauthor={Zongzheng Zhang}]{hyperref}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\sob}{H^2(\R^d)}
+\newcommand{\e}{\varepsilon}
+\newcommand{\dd}{\,d}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape\color{ink}Localized waves without instantaneous eigenstates}
+\fancyhead[R]{\small\color{ink}Z. Zhang}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1.2em}
+\raggedbottom
+\allowdisplaybreaks[2]
+\clubpenalty=7000\widowpenalty=7000
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\sffamily\color{teal} MATHEMATICAL PHYSICS \quad$\cdot$\quad WORKING PAPER \quad$\cdot$\quad 14 DECEMBER 2026}\par
+\vspace{1.4em}
+{\LARGE\bfseries\color{ink} Localized waves without instantaneous eigenstates\par}
+\vspace{.55em}
+{\large\color{ink} Three constructions for the quantum ping-pong problem\par}
+\vspace{1.25em}
+{\large Zongzheng Zhang}\par
+\vspace{.25em}
+{\itshape Tsinghua University}
+\end{center}
+\begin{abstract}
+A time-dependent Schr\"odinger equation can have a uniformly localized
+solution even when every instantaneous Hamiltonian has empty point
+spectrum. We first give an explicit one-dimensional example. We then
+construct two periodic drives in three dimensions, each with a localized
+Floquet state. One has fixed compact support and takes both signs.
+The other is nonnegative and decays uniformly as $O(1/|x|)$.
+The construction prescribes two local oscillations in the probability
+density with a quarter-period offset. Their kinetic contribution gives a
+strict form estimate at every phase of the drive. For the nonnegative
+example a static exterior selects a single possible embedded energy,
+and a shell parameter excludes it simultaneously in all angular momentum
+channels. The case requiring both nonnegativity and fixed compact
+support remains open here.
+\end{abstract}
+
+\section{The question and the results}
+
+For a real bounded smooth potential $V$ write $H(t)=-\Delta+V(t,x)$
+on $\sob$. We require
+\begin{equation}\label{eq:scope}
+ \lim_{R\to\infty}\sup_{t\ge0,\ |x|>R}|V(t,x)|=0,\qquad
+ \sigma_{\rm p}(H(t))=\varnothing\quad(t\ge0).
+\end{equation}
+Can a unit vector solve $i\partial_t\psi=H(t)\psi$ and satisfy
+\begin{equation}\label{eq:loc}
+ \lim_{R\to\infty}\sup_{t\ge0}\int_{|x|>R}|\psi(t,x)|^2\dd x=0?
+\end{equation}
+This is the formulation in Physics Commons PC-1133 \cite{PC} of
+the broader question in Soffer \cite[\S14.2]{Soffer}.
+It only asks for one dimension in which the answer is affirmative.
+The distinct formulation in the AIM collection \cite{AIM} requires
+a nonnegative potential supported in one fixed ball in three dimensions,
+with all space-time derivatives bounded.
+
+\begin{theorem}\label{thm:main}
+There are real $C^\infty$ potentials with bounded derivatives of every
+order satisfying \eqref{eq:scope} and normalized solutions satisfying
+\eqref{eq:loc} in each of the following classes.
+\begin{enumerate}
+\item On the line, $V=O((1+x^2)^{-1})$, with an explicit solution
+and a uniform tail mass $O(R^{-3})$.
+\item In $\R^3$, $V$ is radial and periodic in time, supported in
+$|x|\le10$, and takes both signs. The state has exponential spatial decay.
+\item In $\R^3$, $V$ is radial, periodic in time, nonnegative and
+$O((1+|x|)^{-1})$. The tail mass is $O(R^{-7})$.
+\end{enumerate}
+In the periodic cases the solution has the form $e^{-iEt}P(t,x)$
+with $P$ periodic and nonconstant density. The time dependence of
+the potential is confined to a fixed bounded region.
+\end{theorem}
+
+The first construction suffices for \eqref{eq:scope}--\eqref{eq:loc}.
+It approaches a zero-energy bound state of a limiting operator.
+The periodic constructions address the possibility that localization
+requires such a limit. The final corollary also gives a nonnegative
+example supported in a finite ball at each time, with the radius
+growing in time.
+
+\paragraph{Context.}
+Estimates on the scattering subspace, for example those of
+Soffer and Wu \cite[Theorem~1.2]{SW}, leave room for a complementary
+localized component. Complete ionization under periodic forcing has
+been studied by Costin, Costin and Lebowitz \cite{CCL}. Their results
+involve additional conditions on the forcing. The periodic drives
+here are designed together with the state. In particular their
+dependence on time through a reciprocal density need not be a
+trigonometric polynomial. We make no genericity assertion.
+
+\paragraph{Evolution convention.}
+The explicit solutions are $C^1$ into $L^2$ and continuous into $H^2$,
+as verified below. All our potentials are continuous in time in the
+supremum norm. Writing $U_0(t)=e^{it\Delta}$, differentiation of
+$U_0(-t)\psi(t)$ gives the identity
+\begin{equation}\label{eq:duhamel}
+ \psi(t)=U_0(t)\psi(0)-i\int_0^t U_0(t-s)V(s)\psi(s)\dd s .
+\end{equation}
+The integrand is norm continuous. The multiplier of $U_0(t)$ for
+Fourier phase $e^{-2\pi i x\cdot\xi}$ is $e^{-4\pi^2it|\xi|^2}$.
+Iteration on bounded intervals gives uniqueness, since successive
+integral terms are bounded by the exponential series. The real
+multiplication operator gives unitary evolution, also seen by the
+bounded self-adjoint interaction-picture equation and its backward
+solution. Real bounded perturbations preserve self-adjointness on
+$H^2$. Thus an $H^2$ distributional eigenvector is precisely an
+operator eigenvector.
+
+\input{line}
+\input{pump}
+\input{compact}
+\input{positive}
+\input{end}
+\end{document}

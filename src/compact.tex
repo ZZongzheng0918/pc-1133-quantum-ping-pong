@@ -1,0 +1,96 @@
+\section{A periodic potential supported in a fixed ball}\label{sec:compact}
+
+\paragraph{Radial conventions.}
+A radial wave in $\R^3$ is written as
+$\psi(t,x)=u(t,r)/(\sqrt{4\pi}\,r)$ for $r=|x|$, so its squared norm
+is $\int_0^\infty |u|^2\dd r$. For radial $V$ the spherical harmonic
+of degree $\ell$ gives the one-dimensional expression
+\begin{equation}\label{eq:partial}
+ -\partial_r^2+V(t,r)+\frac{\ell(\ell+1)}{r^2}
+\end{equation}
+after multiplication by $r$. This follows from the polar Laplacian
+and the eigenvalues of the spherical Laplacian. A nonzero $H^2$
+eigenvector would have a nonzero radial coefficient in at least one
+channel by completeness. Elliptic regularity gives smoothness locally
+by iterating the eigenvalue equation with smooth coefficients.
+The regular reduced coefficient is $O(r^{\ell+1})$ at zero by
+Taylor expansion and orthogonality to lower degrees.
+
+For a real profile $w$ equal to one on $I$, put $A=w\sqrt\rho$.
+On any interval where $w$ is positive use
+\begin{equation}\label{eq:radial}
+ u=e^{-iEt+iS} A,\qquad V=E+\frac{A''}{A}+D ,
+\end{equation}
+where primes denote radial derivatives. Equation \eqref{eq:inverse}
+holds with $r$ in place of $x$ because $w=1$ on the drive and is
+time independent elsewhere. The norm is independent of time since
+$\int_I(\rho-1)=0$. Divide the resulting wave by $\|w\|_{L^2(0,\infty)}$
+throughout. Near zero we use $w=r$, so the physical wave is regular
+and $V=E$ there.
+
+\subsection{Attaching a free evanescent exterior}
+
+Take a smooth nondecreasing $\chi$ equal to zero on $(-\infty,0]$
+and one on $[1,\infty)$. It can be formed by integrating a normalized
+positive bump on $(0,1)$. Define
+\[
+ w_0(r)=(1-\chi(r-1))r+\chi(r-1),\quad
+ \kappa=10^{-33},\quad E=-\kappa^2,\quad
+ w(r)=w_0(r)e^{-\kappa\chi(r-9)(r-10)} .
+\]
+For $r\ge10$, $w=e^{-\kappa(r-10)}$ and $V=0$.
+This gives a smooth bounded potential with bounded derivatives of
+every order and a wave with the claimed exponential decay.
+The very small value of $\kappa$ gives a long decay length. The
+localization assertion is qualitative. The state is in $H^2$ and
+has continuous $L^2$ time derivative by its explicit exterior and
+smooth compact interior.
+
+The potential is negative near zero. To see a positive value take
+$t=0$ in the first cell. Since $g(-1)=0$ and $g(1/4)\ge3/40$,
+at some point $g'\ge 3/50$ and $\sqrt{1+\e g'}\ge1+\e/50$.
+At the left edge this amplitude is one with derivative zero.
+Taylor's formula on a cell of length two gives $A''\ge\e/100$
+somewhere. There $A<2$ and $5\e\omega^2+\kappa^2<\e/200$.
+
+\subsection{Exclusion of all instantaneous eigenvalues}
+
+Fix $t$ and let $u$ now denote a possible reduced eigenfunction
+in \eqref{eq:partial}. On $(0,10)$ write $v=u/A$, $p=A^2$,
+$X=\int_0^{10}p|v'|^2$ and $c=L^{-1}\int_I v$.
+Integrating the derivative of $AA'|v|^2$ yields
+\begin{align}
+ \int_0^{10}(|u'|^2+V|u|^2)\dd r
+ &=X+\int_I \rho D|v|^2\dd r
+ -\kappa^2\int_0^{10}p|v|^2\dd r-\kappa|v(10)|^2 .
+ \label{eq:boundary}
+\end{align}
+The lower endpoint contributes zero since $A=r$ there and $v$
+is bounded. The last term uses $A(10)=1$ and $A'(10)=-\kappa$.
+Lemma~\ref{lem:drive} and $\rho\le3/2$ give
+\[
+ X+\int_I\rho D|v|^2\dd r\ge X/6+G\e^2\omega^2|c|^2/24 .
+\]
+
+For clarity, the two negative terms are controlled by elementary
+one-dimensional estimates. On $[1,10]$, $1/2\le p\le9$ and
+\[
+ M:=\sup_{[1,10]}|v|^2\le2|c|^2+36X .
+\]
+Indeed compare $v(r)$ to each value on $I$, use Cauchy--Schwarz
+over length at most nine and average. For $0<r<1$ use $p=r^2$,
+which gives $|v(r)|^2\le2M+2X/r$ by integrating back from $1$.
+Consequently
+\[
+ \int_0^{10}p|v|^2\dd r+|v(10)|^2
+ \le83M+X\le3000(|c|^2+X).
+\]
+As $3000\kappa<\min(1/6,G\e^2\omega^2/24)$,
+\eqref{eq:boundary} is strictly positive unless $u$ vanishes
+throughout the interior. Such vanishing forces $u=0$ by uniqueness.
+The exterior kinetic energy and the centrifugal term are nonnegative.
+Thus no nonzero eigenvector has energy at most zero. The energy
+identity follows by radial integration by parts, or directly from
+the $H^1$ form in each channel. At positive energies apply
+Lemma~\ref{lem:ode} outside radius ten to the integrable centrifugal
+term. This proves part 2 of Theorem~\ref{thm:main}.

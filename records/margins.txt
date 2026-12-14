@@ -1,0 +1,5 @@
+PASS rational margins for all three constructions
+line: D/(s*y) >= 11/225
+cell: minimum coefficient on mean squared >= 8.33333333333e-29
+compact: boundary and mass cost coefficient <= 3e-30
+positive: all matched-channel intervals have total length <= 64304361/2087031250 (0.0308114030396)

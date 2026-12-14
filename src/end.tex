@@ -1,0 +1,87 @@
+\section{Finite support at each time and the remaining restriction}
+
+\begin{corollary}\label{cor:cut}
+There is also a smooth nonnegative radial potential in $\R^3$ with
+all derivatives bounded, supported for each $t\ge0$ in
+$\{|x|\le15+t\}$, satisfying \eqref{eq:scope} and admitting a unit
+solution with \eqref{eq:loc}.
+\end{corollary}
+\begin{proof}
+Denote the potential and unit wave of part 3 by $V$ and $\psi$.
+Take $\widetilde V(t,r)=V(t,r)(1-\chi(r-14-t))$.
+The asserted smoothness and uniform spatial decay follow immediately.
+Every frozen operator is nonnegative, has no zero mode by the
+gradient argument, and has no positive eigenvalues by
+Lemma~\ref{lem:ode} on each exterior channel. Let $\widetilde U(t,s)$
+be its unitary evolution. The product of the $O(r^{-1})$ potential
+and the tail of $\psi$ gives
+\[
+ \|(\widetilde V(t)-V(t))\psi(t)\|_2
+ \le C(14+t)^{-9/2}.
+\]
+Duhamel's formula between two times shows that
+$\widetilde U(0,T)\psi(T)$ is Cauchy as $T\to\infty$,
+since the distance between any two such vectors is at most the
+integral of the displayed bound between those times. Write $\psi_0$
+for its unit limit. Then
+\[
+ \|\widetilde U(t,0)\psi_0-\psi(t)\|_2
+ \le\int_t^\infty C(14+s)^{-9/2}\dd s .
+\]
+This proves tightness at late times by comparison. On every compact
+time interval the orbit is a compact subset of $L^2$, hence uniformly
+tight by a finite net. Combining the two statements gives
+\eqref{eq:loc} for the exact evolved state.
+\end{proof}
+
+The cutoff in this corollary moves outwards. The compact example
+of Section~\ref{sec:compact} instead uses a negative region, and
+the nonnegative periodic example of Section~\ref{sec:positive}
+uses a static oscillatory tail. None establishes confinement for
+a nonnegative potential supported in one fixed ball as in
+\cite{AIM}. The constructions are existence results. They make
+no claim of stability under general perturbations of the drive.
+
+\paragraph{Acknowledgments and status.}
+This work was motivated by Physics Commons PC-1133. OpenAI Codex
+assisted with the constructions, literature searches, drafting,
+typesetting and consistency checks. This working paper has not
+undergone independent review. It gives analytic arguments and does
+not claim a Lean verification.
+
+\begin{thebibliography}{9}\small
+\bibitem{Soffer} A. Soffer.
+\emph{A new paradigm for scattering theory of linear and nonlinear
+waves: review and open problems}. Adv. Contin. Discrete Models
+\textbf{2024}, 34, \S14.2.
+\href{https://doi.org/10.1186/s13662-024-03831-6}{doi:10.1186/s13662-024-03831-6}.
+
+\bibitem{PC} OpenRSI Foundation.
+\href{https://openrsi.foundation/openrsi-physics/\#commons/p/PC-1133}{Physics Commons PC-1133},
+Soffer's quantum ping-pong problem with no instantaneous bound states.
+See the \href{https://openrsi.foundation/openrsi-physics/data/commons_founding.json}{public catalog},
+entry PC-001133, accessed 14 December 2026.
+
+\bibitem{AIM} M. Colbrook, AIM Open Applied Problems,
+\href{https://github.com/MColbrook/AIM/blob/main/problems/445-positive-time-dependent-potential-localization.md}{problem 445},
+\emph{Can bounded positive time-dependent potentials trap a
+Schr\"odinger wave?} Statement accessed 14 December 2026.
+
+\bibitem{SW} A. Soffer and X. Wu.
+\emph{Local Decay Estimates}.
+\href{https://arxiv.org/pdf/2211.00500v4}{arXiv:2211.00500v4}, \S1.1.
+
+\bibitem{CCL} O. Costin, R. D. Costin and J. L. Lebowitz.
+\emph{Time asymptotics of the Schroedinger wave function in
+time-periodic potentials}.
+\href{https://arxiv.org/abs/math-ph/0608030}{arXiv:math-ph/0608030}.
+
+\bibitem{PJ} A. Patra and C. Jarzynski.
+\emph{Shortcuts to adiabaticity using flow fields}.
+\href{https://arxiv.org/abs/1707.01490}{arXiv:1707.01490}.
+
+\bibitem{Liu} W. Liu.
+\emph{Sharp bound on the largest positive eigenvalue for
+one-dimensional Schr\"odinger operators}.
+\href{https://arxiv.org/abs/1709.05611}{arXiv:1709.05611}.
+\end{thebibliography}

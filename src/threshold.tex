@@ -1,0 +1,142 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,lmodern,microtype,xcolor,fancyhdr}
+\usepackage[hmargin=25mm,top=24mm,bottom=24mm,headheight=14pt,headsep=7mm]{geometry}
+\definecolor{ink}{RGB}{21,40,67}
+\definecolor{teal}{RGB}{0,101,104}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,
+pdftitle={Localization at an asymptotic zero mode},pdfauthor={Zongzheng Zhang}]{hyperref}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\dd}{\,d}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\sect}[1]{\par\vspace{8pt}\noindent{\large\bfseries\color{teal}#1}\par\nobreak\vspace{4pt}\noindent\ignorespaces}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{teal}PHYSICS COMMONS\enspace / \enspace PC-1133}
+\fancyhead[R]{\small\sffamily\color{ink}MATHEMATICAL NOTE\enspace / \enspace 14 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{ink}Zongzheng Zhang\enspace / \enspace Tsinghua University}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage\enspace / \enspace 2}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parindent}{1.15em}
+\setlength{\emergencystretch}{1em}
+\linespread{1.055}
+\raggedbottom
+\begin{document}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\noindent{\color{ink}\bfseries\LARGE Localization at an asymptotic zero mode}\par
+\smallskip
+\noindent{\sffamily\large\color{teal}A one-dimensional solution of Soffer's quantum ping-pong problem}\par
+\medskip
+\noindent\textbf{Claim.}
+There is a real, bounded potential, smooth on $[0,\infty)\times\R$ and uniformly
+decaying in space, for which every frozen Hamiltonian has empty point spectrum,
+yet a unit initial state evolves along a uniformly localized trajectory.
+We construct the solution by prescribing its limit at infinite time.
+
+\sect{1\quad A threshold state and its perturbation}
+Write $H_0=-\partial_x^2$ on $H^2(\R)$ and $U(t)=e^{-itH_0}$ on $L^2(\R;\C)$.
+Let $y(x)=(1+x^2)^{-1}$, $a=y$, $g(x)=-2xy(x)$ and put
+\[
+ W=6y-8y^2,\qquad q(t)=e^{-32\max(t,0)},\qquad
+ \boxed{\ V_t=W+q(t)y\ }.                                      \tag{1}
+\]
+Then $a'=ga$ and $g'=W-g^2$, so $a''=Wa$. In particular $a\in H^2$ is
+a nontrivial eigenfunction of $H_0+W$ at energy zero. The estimate $|V_t|\le7y$
+gives uniform spatial decay. The extension to negative times is bounded
+and continuous. On $t\ge0$ the expression with $e^{-32t}$ gives a smooth
+extension across the boundary. Every finite time has $q(t)>0$.
+
+\sect{2\quad Exclusion of all frozen eigenvalues}
+Fix $t\ge0$ and $E\in\R$. Take the real or imaginary part $u$ of a putative
+$H^2$ eigenstate and let $v=u'$. Both lie in $L^2$ and have locally absolutely
+continuous representatives. The weak identities $u'=v$ and $v'=(V_t-E)u$
+then have continuous right sides, so both hold classically. We use the
+fact that a nondecreasing real $L^1(\R)$ function vanishes identically.
+Any nonzero value would bound its absolute value below on a half-line.
+
+\smallskip\noindent
+\textbf{Nonpositive energies.} If $E\le0$, the flux $B=u(v-gu)$ is integrable
+since $|g|\le1$. Direct differentiation gives
+\[
+ B'=(v-gu)^2+(q(t)y-E)u^2\ \ge\ q(t)yu^2.                       \tag{2}
+\]
+Hence $B=0$ and $u=0$. The strict inequality $q(t)>0$ is needed here
+only at the chosen time.
+
+\smallskip\noindent
+\textbf{Positive energies.} For $E>0$ set $c=1+50/E$ and
+$F(x)=\exp(c\arctan x)$. This weight is positive and bounded for each
+fixed $E$, with $F'=cyF$. Thus $D=F(v^2+Eu^2)$ is integrable and
+\begin{align*}
+ D'&=F\{cy(v^2+Eu^2)+2V_tuv\}\\
+   &\ge Fy\{(c-1)v^2+(cE-49)u^2\}\ \ge\ Fy u^2 .                 \tag{3}
+\end{align*}
+Indeed $14|uv|\le v^2+49u^2$. Again $D=0$ forces $u=0$.
+The argument applies to both components and excludes embedded eigenvalues.
+
+\sect{Why a localized orbit is still possible}
+The lower bound in (2) vanishes as $t\to\infty$. A wave can approach $a$
+without ever being an eigenstate of the instantaneous operator. To find the
+required initial state we solve backwards for an exponentially small
+correction to $a$.
+\newpage
+
+\sect{3\quad Construction from the terminal condition}
+Use $Y$ for multiplication by $y$ and $V_t$ for multiplication by the
+potential in (1). On the Banach space $C_b(\R;L^2)$ define
+\[
+ (Tv)(t)=i\int_0^\infty e^{-32s}U(-t-s)
+   \big[V_{t+s}U(t+s)v(t+s)+Ya\big]\dd s .                     \tag{4}
+\]
+The group is strongly continuous by Plancherel and dominated convergence,
+with frequency multiplier $\exp(-it(2\pi)^2|\xi|^2)$. The integrand is
+continuous in $t$ for each $s$ and has norm at most
+$e^{-32s}(7\norm{v}_\infty+\norm{a}_2)$. Thus (4) defines a bounded
+continuous function by Bochner integration. Unitarity gives
+\[
+ \norm{Tv-Tw}_\infty\le\tfrac7{32}\norm{v-w}_\infty,\qquad
+ \norm{Tv}_\infty\le\tfrac1{32}(7\norm{v}_\infty+\norm{a}_2).
+\]
+The unique fixed point satisfies $\norm{v}_\infty\le\norm{a}_2/25$.
+For $t\ge0$ define $z(t)=q(t)U(t)v(t)$, $\Psi(t)=a+z(t)$ and
+$b(t)=V_tz(t)+q(t)Ya$. Multiplying (4) by $q(t)$ and setting $r=t+s$ yields
+\[
+ U(-t)z(t)=i\int_t^\infty U(-r)b(r)\dd r .
+\]
+The exponential bound makes this integral absolutely convergent. Subtract its value at zero. Because $H_0a=-Wa$, we also have
+$\partial_r[U(-r)a]=-iU(-r)Wa$ in $L^2$. Integrating and adding gives
+\[
+ U(-t)\Psi(t)=\Psi(0)-i\int_0^t U(-r)V_r\Psi(r)\dd r,             \tag{5}
+\]
+using $Wa+b(r)=V_r\Psi(r)$. All finite-interval integrands are continuous.
+Applying $U(t)$ gives the forward Duhamel equation with the required sign.
+
+\sect{4\quad Normalization and uniform localization}
+We have $\norm{\Psi(0)}_2\ge 24\norm{a}_2/25>0$. Divide (5) by this
+initial norm to obtain the unit-initial-state solution $\psi$. In fact
+\[
+ \norm{\psi(t)-a/\norm{\Psi(0)}_2}_2\le e^{-32t}/24.             \tag{6}
+\]
+Given $\varepsilon>0$, cover $L^2$ by open balls of radius
+$\sqrt{\varepsilon}/2$ centered at compactly supported functions. A ball
+containing the limit covers a tail of the trajectory. Compactness of the
+remaining continuous image of a closed bounded time interval supplies
+finitely many more balls. Choose $R$ enclosing all their centers' supports.
+Then $\int_{|x|>R}|\psi(t,x)|^2\dd x\le\varepsilon/4$ for every $t\ge0$.
+\hfill$\square$
+
+\medskip\hrule\medskip
+{\small\noindent\textbf{Scope and verification.}
+The Lean 4 proof of \texttt{exists\_quantum\_ping\_pong} uses (1)--(5)
+and strong convergence. The limiting operator has an eigenstate, which is
+allowed by the quantification over finite times. The potential changes sign
+and is nonperiodic. No assertion about nonnegative, compactly supported
+periodic potentials is made. OpenAI Codex assisted with derivation,
+formalization and writing.\par
+\smallskip\noindent
+\textbf{Problem sources.} A. Soffer, \emph{A new paradigm for scattering
+theory of linear and nonlinear waves}, \S14.2,
+\href{https://doi.org/10.1186/s13662-024-03831-6}{Adv. Contin. Discrete Models
+(2024), 34}. OpenRSI Foundation,
+\href{https://openrsi.foundation/openrsi-physics/\#commons/p/PC-1133}{Physics Commons PC-1133}.}
+\end{document}

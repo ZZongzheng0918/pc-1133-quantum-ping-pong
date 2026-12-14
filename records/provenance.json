@@ -1,0 +1,22 @@
+{
+  "task": "PC-001133",
+  "date": "2026-12-14",
+  "execution": "Local isolated Linux run of the registered check.py with Lean 4.35.0, standard Bubblewrap and prebuilt dependencies. No remote adjudication.",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "physlib": "4a0b4acf65e13854b5c99a167749d295f849c958",
+  "target": "exists_quantum_ping_pong",
+  "checker_exit_status": 0,
+  "comparator_export_exit_status": 0,
+  "sha256": {
+    "submission/Solution.lean": "e69778f220354aae572f44988d02cc24032d3c4f89c27778927255a0879f7b80",
+    "task/Challenge.lean": "42be656c9fd764285d0001641eab65947ae15a6c60621c0746481f73d1948db2",
+    "task/check.py": "c23800d59fbb5ff5649c4e8a8b09af20d4fc74e09a5076ad9ff6919f4a975522",
+    "task/lean-toolchain": "ead308ab4fc749eb2389819903fd7baa11bf06e490827f6896a8cbfe622fa703",
+    "task/lake-manifest.json": "1ea5a71f83d7180a8909ef4469ad779435b678f129ccf453ef62b395af88471e",
+    "task/lakefile.toml": "4ea0a56fd61909ba87456a81577c30ae5959d2f8cd66ddf3471557880ea12171",
+    "records/verdict.json": "fb62ea5d2947d28c19a66d810643cf229d23199a7a2ed9416dc8d4c774d51dde",
+    "records/comparator.txt": "597086dfeb636185c69886eeb859849866de710efef1b22127c5ebf186f2c6fc",
+    "records/axioms.txt": "f42d67eea3d6b9e383b109d41e364bf7b7be62c4100e19f4808783be4bcb1220"
+  }
+}

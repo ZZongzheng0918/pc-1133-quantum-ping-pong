@@ -1,0 +1,91 @@
+\section{An explicit solution on the line}\label{sec:line}
+
+For a positive amplitude $A$ and a phase $S$, insertion of
+$\psi=A e^{iS-iEt}$ gives two real equations
+\begin{equation}\label{eq:inverse}
+ (A^2)_t+2(A^2 S_x)_x=0,\qquad
+ V=E+\frac{A_{xx}}{A}+D,\qquad D=-S_t-S_x^2 .
+\end{equation}
+We use the first equation to prescribe a density and the second
+to construct the potential. Related methods for designing a potential from a continuity equation
+are discussed in \cite{PJ}. The sign of $D$ will exclude frozen
+eigenstates at and below the continuum threshold.
+
+Set $E=0$ and, for $t\ge0$, let
+\[
+ s=e^{-t}/4,\quad y=(1+x^2)^{-1},\quad h(y)=7y^2-8y^3,
+ \qquad p=y^2,\quad Q=-xy^4 .
+\]
+An explicit normalized wave and its potential are
+\begin{align}
+ A&=\sqrt{2/\pi}\,y\sqrt{1+s h(y)},&
+ S&=\frac{s}{4}\int_0^y\frac{dz}{1+s h(z)},\label{eq:line}\\
+ \psi&=A e^{iS},&
+ V&=A_{xx}/A-S_t-S_x^2 .\notag
+\end{align}
+Indeed $|h|\le1$ on $[0,1]$ by differentiation, $Q'=p h(y)$,
+$Q(\pm\infty)=0$ and $\int_{\R} p=\pi/2$. This proves normalization.
+Moreover
+\[
+ S_x=-\frac{sxy^2}{2(1+s h(y))},\qquad
+ 2A^2S_x=(2/\pi)sQ,\qquad (A^2)_t=-(2/\pi)sQ' .
+\]
+Thus \eqref{eq:inverse} holds. Differentiating in $s$ gives
+\begin{equation}\label{eq:Dline}
+ D=\frac{s}{4}\int_0^y\frac{dz}{(1+s h(z))^2}
+  -\frac{s^2 x^2y^4}{4(1+s h(y))^2}
+ \ \ge\ \frac{sy}{4}
+ \left(\frac{16}{25}-\frac49\right)>0 .
+\end{equation}
+Here $x^2y^4\le y$ and $s\le1/4$.
+
+All space-time derivatives are bounded. To see the decay of the
+quotient write $A=\sqrt{2/\pi}\,y F(s,y)$, with $F$ smooth and
+bounded away from zero on the compact parameter rectangle.
+Then $y''/y=O(y)$ and $(y')^2/y=O(y^2)$, so $A_{xx}/A=O(y)$
+uniformly. The same representation or direct differentiation
+gives bounded derivatives of the quotient, and $D=O(y)$.
+The wave and its first time and first two space derivatives are
+bounded by $C y$, which gives the regularity for
+\eqref{eq:duhamel}. For $R>0$,
+\[
+ \sup_{t\ge0}\int_{|x|>R}|\psi(t,x)|^2\dd x
+ \le\frac{5}{3\pi R^3}.
+\]
+If a bounded continuous potential on the whole time axis is desired,
+extend $V$ by its value at $0$ for $t<0$. For a smooth extension one
+may instead replace $t$ in the formula for $V$ by a smooth function
+equal to $t$ for $t\ge0$ and taking values above $-\log 2$ everywhere.
+
+\paragraph{Frozen spectrum.}
+Fix $t$. For $u\in H^1(\R)$, integration by parts gives
+\begin{equation}\label{eq:factor}
+ \int (|u'|^2+V|u|^2)
+ =\int |u'-(A_x/A)u|^2+\int D|u|^2 .
+\end{equation}
+First use compactly supported smooth functions and then density,
+since $A_x/A$ is bounded. By \eqref{eq:Dline} this is strictly
+positive for any nonzero $u$. No uniform spectral gap is claimed.
+Positive energies are excluded by the following elementary observation
+because $V(t,\cdot)\in L^1(\R)$.
+
+\begin{lemma}\label{lem:ode}
+If $U$ is real, bounded and integrable on a half-line, then
+$-u''+Uu=k^2u$ has no nonzero square-integrable solution there
+for $k>0$.
+\end{lemma}
+\begin{proof}
+For a real nonzero solution let $B^2=u^2+(u'/k)^2$.
+Uniqueness gives $B>0$ and $|(\log B)'|\le |U|/(2k)$.
+Consequently $B$ stays bounded below. If $u$ were square integrable,
+so would be $u''$, hence also $u'$ away from the finite endpoint.
+For the last implication multiply by a smooth cutoff vanishing near
+the endpoint and equal to one far out, extend by zero, and use
+Plancherel. This contradicts the lower bound for $B$.
+Take a nonzero real or imaginary part for a complex solution.
+\end{proof}
+
+This proves part 1 of Theorem~\ref{thm:main}. The limiting potential
+is $y''/y$, with zero mode $y$. Strict positivity in \eqref{eq:Dline}
+is only required at finite times. The next construction avoids a
+limiting operator altogether.

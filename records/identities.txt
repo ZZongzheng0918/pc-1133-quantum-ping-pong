@@ -1,0 +1,3 @@
+PASS line: density primitive, continuity equation, phase derivatives and square
+PASS inverse Schrodinger equation, frozen square, endpoint term and local work identity
+PASS Pruefer system and free centrifugal comparison at arbitrary angular momentum

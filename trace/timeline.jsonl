@@ -1,0 +1,85 @@
+{"utc":"2026-12-13T16:04:51.000Z","source":"Codex session","run":"analysis","event":"start"}
+{"utc":"2026-12-13T16:14:57.038Z","source":"original working file mtime","file":"src/main.tex"}
+{"utc":"2026-12-13T16:15:27.832Z","source":"original working file birthtime","file":"src/line.tex","description":"First file creation"}
+{"utc":"2026-12-13T16:16:10.675Z","source":"original working file mtime","file":"src/pump.tex"}
+{"utc":"2026-12-13T16:16:51.466Z","source":"original working file mtime","file":"src/compact.tex"}
+{"utc":"2026-12-13T16:17:52.714Z","source":"original working file mtime","file":"src/positive.tex"}
+{"utc":"2026-12-13T16:19:07.937Z","source":"original working file mtime","file":"src/end.tex"}
+{"utc":"2026-12-13T16:19:07.977Z","source":"original working file mtime","file":"src/line.tex"}
+{"utc":"2026-12-13T16:19:45.801Z","source":"original working file mtime","file":"verification/figure.py"}
+{"utc":"2026-12-13T16:20:23.029Z","source":"original working file mtime","file":"verification/margins.py"}
+{"utc":"2026-12-13T16:20:49.773Z","source":"original working file mtime","file":"verification/line.py"}
+{"utc":"2026-12-13T16:21:12.253Z","source":"original working file mtime","file":"verification/phase.py"}
+{"utc":"2026-12-13T16:22:54.199Z","source":"original working file birthtime","file":"verification/identities.py","description":"First file creation"}
+{"utc":"2026-12-13T16:24:12.288Z","source":"original working file mtime","file":"verification/identities.py"}
+{"utc":"2026-12-13T16:25:41.317Z","source":"original working file mtime","file":"output/pdf/quantum-ping-pong.pdf"}
+{"utc":"2026-12-13T16:27:22.000Z","source":"Codex session","run":"analysis","event":"end"}
+{"utc":"2026-12-13T16:27:57.000Z","source":"Codex session","run":"formalization","event":"start"}
+{"utc":"2026-12-13T16:38:41.209Z","source":"original working file birthtime","file":"formal/Profile.lean","description":"First file creation"}
+{"utc":"2026-12-13T16:39:23.919Z","source":"original working file birthtime","file":"formal/Flux.lean","description":"First file creation"}
+{"utc":"2026-12-13T16:41:46.924Z","source":"original working file birthtime","file":"formal/Exclusion.lean","description":"First file creation"}
+{"utc":"2026-12-13T16:44:11.007Z","source":"original working file mtime","file":"formal/Localization.lean","description":"Strong convergence implies uniform localization"}
+{"utc":"2026-12-13T16:46:22.000Z","source":"Lean module log mtime","module":"Localization","file":"formal/Localization.lean","log_bytes":0}
+{"utc":"2026-12-13T16:46:27.248Z","source":"original working file birthtime","file":"formal/Weak.lean","description":"First file creation"}
+{"utc":"2026-12-13T16:47:51.968Z","source":"original working file mtime","file":"formal/Weak.lean","description":"From weak derivatives to continuous representatives on the line"}
+{"utc":"2026-12-13T16:47:58.631Z","source":"original working file mtime","file":"formal/Flux.lean","description":"Scalar energy and flux inequalities"}
+{"utc":"2026-12-13T16:48:03.000Z","source":"Lean module log mtime","module":"Weak","file":"formal/Weak.lean","log_bytes":0}
+{"utc":"2026-12-13T16:48:25.504Z","source":"original working file mtime","file":"formal/Exclusion.lean","description":"Absence of real classical square-integrable modes"}
+{"utc":"2026-12-13T16:48:25.554Z","source":"original working file mtime","file":"formal/Profile.lean","description":"A smooth decaying field and a threshold profile"}
+{"utc":"2026-12-13T16:48:50.000Z","source":"Lean module log mtime","module":"Profile","file":"formal/Profile.lean","log_bytes":0}
+{"utc":"2026-12-13T16:48:57.892Z","source":"original working file birthtime","file":"formal/RealMode.lean","description":"First file creation"}
+{"utc":"2026-12-13T16:48:58.000Z","source":"Lean module log mtime","module":"Flux","file":"formal/Flux.lean","log_bytes":0}
+{"utc":"2026-12-13T16:49:06.000Z","source":"Lean module log mtime","module":"Exclusion","file":"formal/Exclusion.lean","log_bytes":0}
+{"utc":"2026-12-13T16:49:27.422Z","source":"original working file mtime","file":"formal/RealMode.lean","description":"Absence of real weak modes"}
+{"utc":"2026-12-13T16:49:32.000Z","source":"Lean module log mtime","module":"RealMode","file":"formal/RealMode.lean","log_bytes":0}
+{"utc":"2026-12-13T16:49:57.523Z","source":"original working file birthtime","file":"formal/Chart.lean","description":"First file creation"}
+{"utc":"2026-12-13T16:50:28.716Z","source":"original working file birthtime","file":"formal/Frozen.lean","description":"First file creation"}
+{"utc":"2026-12-13T16:50:58.372Z","source":"original working file mtime","file":"formal/Chart.lean","description":"Testing a complex distribution in the one-dimensional chart"}
+{"utc":"2026-12-13T16:55:56.106Z","source":"original working file birthtime","file":"formal/Volterra.lean","description":"First file creation"}
+{"utc":"2026-12-13T16:57:18.078Z","source":"original working file birthtime","file":"formal/Mult.lean","description":"First file creation"}
+{"utc":"2026-12-13T16:59:22.646Z","source":"original working file mtime","file":"research/volterra-zh.md"}
+{"utc":"2026-12-13T17:00:43.726Z","source":"original working file birthtime","file":"formal/Split.lean","description":"First file creation"}
+{"utc":"2026-12-13T17:01:56.576Z","source":"original working file birthtime","file":"formal/Flow.lean","description":"First file creation"}
+{"utc":"2026-12-13T17:02:24.000Z","source":"Lean module log mtime","module":"Chart","file":"formal/Chart.lean","log_bytes":0}
+{"utc":"2026-12-13T17:02:47.141Z","source":"original working file mtime","file":"formal/Frozen.lean","description":"No frozen eigenstates on the stated Sobolev domain"}
+{"utc":"2026-12-13T17:02:55.000Z","source":"Lean module log mtime","module":"Frozen","file":"formal/Frozen.lean","log_bytes":0}
+{"utc":"2026-12-13T17:03:55.746Z","source":"original working file mtime","file":"formal/Mult.lean","description":"Bounded multipliers and the free evolution group"}
+{"utc":"2026-12-13T17:04:20.000Z","source":"Lean module log mtime","module":"Mult","file":"formal/Mult.lean","log_bytes":0}
+{"utc":"2026-12-13T17:05:03.992Z","source":"original working file mtime","file":"formal/Flow.lean","description":"The backward integral operator for this potential"}
+{"utc":"2026-12-13T17:05:04.407Z","source":"original working file mtime","file":"formal/Volterra.lean","description":"Contraction for a backward integral equation"}
+{"utc":"2026-12-13T17:05:05.525Z","source":"original working file mtime","file":"formal/Split.lean","description":"Splitting an absolutely convergent future integral"}
+{"utc":"2026-12-13T17:05:31.000Z","source":"Lean module log mtime","module":"Volterra","file":"formal/Volterra.lean","log_bytes":0}
+{"utc":"2026-12-13T17:05:39.000Z","source":"Lean module log mtime","module":"Split","file":"formal/Split.lean","log_bytes":0}
+{"utc":"2026-12-13T17:05:46.000Z","source":"Lean module log mtime","module":"Flow","file":"formal/Flow.lean","log_bytes":0}
+{"utc":"2026-12-13T17:06:13.230Z","source":"original working file birthtime","file":"formal/Mode.lean","description":"First file creation"}
+{"utc":"2026-12-13T17:07:48.926Z","source":"original working file birthtime","file":"formal/Symbol.lean","description":"First file creation"}
+{"utc":"2026-12-13T17:08:03.349Z","source":"original working file mtime","file":"formal/Mode.lean","description":"The threshold profile and its distributional Laplacian"}
+{"utc":"2026-12-13T17:08:07.000Z","source":"Lean module log mtime","module":"Mode","file":"formal/Mode.lean","log_bytes":0}
+{"utc":"2026-12-13T17:08:14.477Z","source":"original working file mtime","file":"formal/Symbol.lean","description":"The Fourier symbol of the Laplacian"}
+{"utc":"2026-12-13T17:08:19.000Z","source":"Lean module log mtime","module":"Symbol","file":"formal/Symbol.lean","log_bytes":0}
+{"utc":"2026-12-13T17:09:14.350Z","source":"original working file mtime","file":"formal/Generator.lean","description":"Testing the free evolution and integrating its generator"}
+{"utc":"2026-12-13T17:09:22.000Z","source":"Lean module log mtime","module":"Generator","file":"formal/Generator.lean","log_bytes":0}
+{"utc":"2026-12-13T17:10:28.281Z","source":"original working file birthtime","file":"formal/Source.lean","description":"First file creation"}
+{"utc":"2026-12-13T17:11:20.760Z","source":"original working file mtime","file":"formal/Source.lean","description":"The source, correction, nonzero initial state and limit"}
+{"utc":"2026-12-13T17:11:25.000Z","source":"Lean module log mtime","module":"Source","file":"formal/Source.lean","log_bytes":0}
+{"utc":"2026-12-13T17:11:53.988Z","source":"original working file mtime","file":"formal/Equation.lean","description":"The Duhamel identity"}
+{"utc":"2026-12-13T17:12:04.000Z","source":"Lean module log mtime","module":"Equation","file":"formal/Equation.lean","log_bytes":0}
+{"utc":"2026-12-13T17:12:12.724Z","source":"original working file birthtime","file":"formal/Finish.lean","description":"First file creation"}
+{"utc":"2026-12-13T17:12:57.126Z","source":"original working file mtime","file":"formal/Finish.lean","description":"Normalization and existence"}
+{"utc":"2026-12-13T17:13:02.000Z","source":"Lean module log mtime","module":"Finish","file":"formal/Finish.lean","log_bytes":0}
+{"utc":"2026-12-13T17:13:56.770Z","source":"original working file birthtime","file":"formal/assemble.py","description":"First file creation"}
+{"utc":"2026-12-13T17:14:36.065Z","source":"original working file mtime","file":"formal/assemble.py"}
+{"utc":"2026-12-13T17:14:44.407Z","source":"original working file mtime","file":"submission/Solution.lean"}
+{"utc":"2026-12-13T17:16:31.000Z","source":"verification log mtime","event":"Comparator requires bwrap, which was missing."}
+{"utc":"2026-12-13T17:16:45.000Z","source":"verification log mtime","event":"First direct kernel replay failed with Const not found in challenge 'String.mk'. The manual export had omitted primitive names."}
+{"utc":"2026-12-13T17:16:57.000Z","source":"verification log mtime","event":"Repeat failed again on missing bwrap."}
+{"utc":"2026-12-13T17:17:49.000Z","source":"verification log mtime","event":"External git command exited with code 1."}
+{"utc":"2026-12-13T17:19:26.000Z","source":"verification log mtime","event":"Git could not lock its config on a read-only filesystem."}
+{"utc":"2026-12-13T17:19:57.000Z","source":"verification log mtime","event":"Read-only filesystem during library build."}
+{"utc":"2026-12-13T17:20:45.000Z","source":"verification log mtime","event":"Rebuilt pinned library cache before the read-only run."}
+{"utc":"2026-12-13T17:21:31.000Z","source":"verification log mtime","event":"Separate kernel replay with complete export targets succeeded. See records/comparator.txt."}
+{"utc":"2026-12-13T17:23:05.716Z","source":"original working file birthtime","file":"src/threshold.tex","description":"First file creation"}
+{"utc":"2026-12-13T17:23:44.542Z","source":"original working file mtime","file":"src/threshold.tex"}
+{"utc":"2026-12-13T17:23:54.896Z","source":"original working file mtime","file":"output/pdf/threshold.pdf"}
+{"utc":"2026-12-13T17:25:29.000Z","source":"verification log mtime","event":"Unchanged checker returned a valid result. See check_output.txt."}
+{"utc":"2026-12-13T17:29:24.000Z","source":"Codex session","run":"formalization","event":"end"}

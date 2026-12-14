@@ -1,0 +1,11 @@
+398763407 c.ndjson
+429184653 s.ndjson
+827948060 total
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+real	2m36.671s
+user	0m43.652s
+sys	0m0.628s
+judge_rc=0

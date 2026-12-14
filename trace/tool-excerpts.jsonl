@@ -1,0 +1,72 @@
+{"run":"analysis","index":1,"tool":"web","q":"https://openrsi.foundation/openrsi-physics/"}
+{"run":"analysis","index":2,"tool":"web","q":"Soffer \"quantum ping pong\" localization solved positive time dependent potential bound states 2026 ..."}
+{"run":"analysis","index":3,"tool":"web","q":"https://raw.githubusercontent.com/MColbrook/AIM/main/problems/445-positive-time-dependent-potential-localization.md"}
+{"run":"analysis","index":4,"tool":"web","q":"\"quantum ping pong\" Soffer solution localization potential Schrödinger 2026 positive arxiv quantum ping-pong time ..."}
+{"run":"analysis","index":5,"tool":"web","q":"\"quantum ping-pong\" \"localization\" Schrödinger operator counterexample positive 2026 Soffer site:arxiv.org ..."}
+{"run":"analysis","index":6,"tool":"web","q":"positive potentials compactly supported Floquet bound states time periodic driven Schrödinger potential counterexample complete ionization Cos"}
+{"run":"analysis","index":7,"tool":"web","q":"\"Floquet bound states\" time periodic compact supported potential \"ionization\" Schrödinger constructed counterexample Costin non ionizing no bo"}
+{"run":"analysis","index":8,"tool":"web","q":"https://arxiv.org/abs/2211.00500v4"}
+{"run":"analysis","index":9,"tool":"web","q":"\"time-periodic\" \"localized solutions\" Schrödinger time dependent compact support construction potentials bound states Floquet Lebowitz exact e"}
+{"run":"analysis","index":10,"tool":"web","q":"https://arxiv.org/pdf/2211.00500v4"}
+{"run":"analysis","index":11,"tool":"web","q":"arxiv shortcuts to adiabaticity flow fields Patra Jarzynski inverse engineering continuity equation probability density fast forward arbitrary"}
+{"run":"analysis","index":12,"tool":"web","q":"'variables' in https://arxiv.org/pdf/1709.05611"}
+{"run":"analysis","index":13,"tool":"node","file":"src/line.tex","op":"write","status":"completed"}
+{"run":"analysis","index":14,"tool":"node","file":"verification/margins.py","op":"write","status":"completed"}
+{"run":"analysis","index":15,"tool":"node","file":"verification/line.py","op":"write","status":"completed"}
+{"run":"analysis","index":16,"tool":"node","file":"verification/phase.py","op":"write","status":"completed"}
+{"run":"analysis","index":17,"tool":"shell","exit":0,"duration":3446,"out":["PASS rational margins for all three constructions","PASS one-dimensional complex Schrodinger residual, 60 samples per step","PASS 64 cell phases with amplitudes and frequency from the paper"]}
+{"run":"analysis","index":18,"tool":"node","file":"verification/identities.py","op":"write","status":"completed"}
+{"run":"analysis","index":19,"tool":"node","file":"verification/identities.py","op":"read","status":"completed"}
+{"run":"analysis","index":20,"tool":"shell","exit":0,"duration":4065,"out":["PASS line: density primitive, continuity equation, phase derivatives and square","PASS inverse Schrodinger equation, frozen square, endpoint term and local work identity","PASS Pruefer system and free centrifugal comparison at arbitrary angular momentum"]}
+{"run":"analysis","index":21,"tool":"shell","exit":0,"duration":19658,"out":["PASS margins","PASS identities","PASS line","PASS phase","PASS margins","PASS identities","PASS line","PASS phase","PASS extracted package checksums and four clean reruns"]}
+{"run":"formalization","index":1,"tool":"web","q":"lean 4.35.0 mathlib4 Windows prebuilt cache version Physlib OpenRSI lean environment Linux comparator official"}
+{"run":"formalization","index":2,"tool":"shell","exit":1,"duration":9737,"out":["=== Weak","Weak.lean:29:6: error: Application type mismatch: The argument","Weak.lean:79:30: error: Function expected at"]}
+{"run":"formalization","index":3,"tool":"shell","exit":1,"duration":18245,"out":["=== Profile","=== Flux","Flux.lean:28:2: error: `simp` made no progress","Flux.lean:55:63: error: No goals to be solved","Flux.lean:62:2: error: `dsimp` made no progress"]}
+{"run":"formalization","index":4,"tool":"shell","exit":0,"duration":16973,"out":["=== Weak","=== Flux","=== Exclusion","Exclusion.lean:15:4: warning: `simp` already closes the goal","Exclusion.lean:22:4: warning: `simp` already closes the goal","Exclusion.lean:59:53: error: Type mismatch","Profile.lean:82:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice","Profile.lean:82:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.","Profile.lean:90:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice","Profile.lean:88:6: warning: Unused tactic linter: `simp only [Pi.mul_apply]` does nothing."]}
+{"run":"formalization","index":5,"tool":"node","file":"formal/Probe.lean","op":"write","status":"completed"}
+{"run":"formalization","index":6,"tool":"node","file":"formal/RealMode.lean","op":"write","status":"completed"}
+{"run":"formalization","index":7,"tool":"shell","exit":0,"duration":24868,"out":["=== Profile","=== Flux","=== Exclusion","Probe.lean:5:7: error(lean.unknownIdentifier): Unknown constant `LinearIsometryEquiv.measurableEmbedding`","Probe.lean:7:7: error(lean.unknownIdentifier): Unknown constant `MeasureTheory.MeasurePreserving.ae`"]}
+{"run":"formalization","index":8,"tool":"shell","exit":0,"duration":9209,"out":["=== RealMode"]}
+{"run":"formalization","index":9,"tool":"shell","exit":1,"duration":10043,"out":["=== Chart","Chart.lean:39:34: error: Application type mismatch: The argument","Chart.lean:73:24: error(lean.unknownIdentifier): Unknown identifier `test_chart`","Chart.lean:73:9: error: Tactic `rcases` failed: `x✝ : ?m.52` is not an inductive datatype"]}
+{"run":"formalization","index":10,"tool":"shell","exit":1,"duration":9743,"out":["=== Chart","Chart.lean:41:44: error: `fun_prop` was unable to prove `ContDiff ℝ ∞ fun x => ↑(φ (chart x))`","Chart.lean:54:2: error: Type mismatch: After simplification, term"]}
+{"run":"formalization","index":11,"tool":"node","file":"formal/Chart.lean","op":"read","status":"completed"}
+{"run":"formalization","index":12,"tool":"node","file":"formal/Chart.lean","op":"read","status":"completed"}
+{"run":"formalization","index":13,"tool":"node","file":"formal/Chart.lean","op":"read","status":"completed"}
+{"run":"formalization","index":14,"tool":"node","file":"research/formalization.md","op":"read","status":"completed"}
+{"run":"formalization","index":15,"tool":"node","file":"formal/Weak.lean","op":"read","status":"completed"}
+{"run":"formalization","index":16,"tool":"node","file":"formal/Split.lean","op":"write","status":"completed"}
+{"run":"formalization","index":17,"tool":"shell","exit":1,"duration":19163,"out":["=== Chart","=== Frozen","Frozen.lean:53:46: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern"]}
+{"run":"formalization","index":18,"tool":"shell","exit":0,"duration":16632,"out":["=== Frozen","=== Volterra","=== Split","Split.lean:21:5: error: typeclass instance problem is stuck","=== Mult","Mult.lean:55:48: error(lean.invalidField): Invalid field `pow_const`: The environment does not contain `Exists.pow_const`, so it is not possible to project the field `pow_const` from an expression","Mult.lean:61:6: error: `gcongr` did not make progress."]}
+{"run":"formalization","index":19,"tool":"shell","exit":0,"duration":13820,"out":["=== Split","=== Mult","Mult.lean:56:6: error: Type mismatch: After simplification, term"]}
+{"run":"formalization","index":20,"tool":"shell","exit":1,"duration":39294,"out":["=== Mult","=== Flow","Flow.lean:12:14: error: Function expected at","Flow.lean:18:6: warning: declaration uses `sorry`","Flow.lean:35:6: warning: declaration uses `sorry`","Flow.lean:59:4: error: Application type mismatch: The argument"]}
+{"run":"formalization","index":21,"tool":"node","file":"formal/Flow.lean","op":"read","status":"completed"}
+{"run":"formalization","index":22,"tool":"shell","exit":0,"duration":41440,"out":["=== Volterra","=== Split","=== Flow"]}
+{"run":"formalization","index":23,"tool":"shell","exit":1,"duration":24673,"out":["=== Mode","Mode.lean:17:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern","Mode.lean:53:24: error: Application type mismatch: The argument","Mode.lean:44:50: error: unsolved goals"]}
+{"run":"formalization","index":24,"tool":"shell","exit":1,"duration":25582,"out":["=== Mode","Mode.lean:60:2: error: Type mismatch: After simplification, term"]}
+{"run":"formalization","index":25,"tool":"shell","exit":1,"duration":10907,"out":["=== Symbol","Symbol.lean:48:37: error: Type mismatch"]}
+{"run":"formalization","index":26,"tool":"shell","exit":0,"duration":10575,"out":["=== Mode"]}
+{"run":"formalization","index":27,"tool":"shell","exit":0,"duration":10735,"out":["=== Symbol"]}
+{"run":"formalization","index":28,"tool":"shell","exit":0,"duration":14664,"out":["=== Generator"]}
+{"run":"formalization","index":29,"tool":"shell","exit":1,"duration":27624,"out":["=== Source","Source.lean:62:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached","Source.lean:67:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached","Source.lean:74:2: error: `simp` made no progress"]}
+{"run":"formalization","index":30,"tool":"node","file":"formal/Source.lean","op":"read","status":"completed"}
+{"run":"formalization","index":31,"tool":"shell","exit":0,"duration":11224,"out":["=== Source"]}
+{"run":"formalization","index":32,"tool":"node","file":"formal/Finish.lean","op":"write","status":"completed"}
+{"run":"formalization","index":33,"tool":"shell","exit":0,"duration":14050,"out":["=== Equation"]}
+{"run":"formalization","index":34,"tool":"shell","exit":1,"duration":13611,"out":["=== Finish","Finish.lean:10:10: error: Application type mismatch: The argument"]}
+{"run":"formalization","index":35,"tool":"shell","exit":0,"duration":18329,"out":["=== Finish","'Ping.full' depends on axioms: [propext, Classical.choice, Quot.sound]"]}
+{"run":"formalization","index":36,"tool":"node","file":"formal/assemble.py","op":"write","status":"completed"}
+{"run":"formalization","index":37,"tool":"shell","exit":0,"duration":1231,"out":["e69778f220354aae572f44988d02cc24032d3c4f89c27778927255a0879f7b80 67614 Solution.lean"]}
+{"run":"formalization","index":38,"tool":"node","file":"research/guide-zh.md","op":"read","status":"completed"}
+{"run":"formalization","index":39,"tool":"node","file":"research/formalization.md","op":"read","status":"completed"}
+{"run":"formalization","index":40,"tool":"node","file":"src/end.tex","op":"read","status":"completed"}
+{"run":"formalization","index":41,"tool":"node","file":"research/formalization.md","op":"read","status":"completed"}
+{"run":"formalization","index":42,"tool":"node","file":"research/guide-zh.md","op":"read","status":"completed"}
+{"run":"formalization","index":43,"tool":"node","file":"src/main.tex","op":"read","status":"completed"}
+{"run":"formalization","index":44,"tool":"node","file":"src/main.tex","op":"read","status":"completed"}
+{"run":"formalization","index":45,"tool":"node","file":"src/threshold.tex","op":"write","status":"completed"}
+{"run":"formalization","index":46,"tool":"node","file":"formal/assemble.py","op":"read","status":"completed"}
+{"run":"formalization","index":47,"tool":"shell","exit":0,"duration":2186,"out":["Your solution is okay!"]}
+{"run":"formalization","index":48,"tool":"node","file":"formal/assemble.py","op":"read","status":"completed"}
+{"run":"formalization","index":49,"tool":"node","file":"research/volterra-zh.md","op":"read","status":"completed"}
+{"run":"formalization","index":50,"tool":"shell","exit":0,"duration":12496,"out":["PASS margins","PASS identities","PASS line","PASS phase","PASS margins","PASS identities","PASS line","PASS phase","e69778f220354aae572f44988d02cc24032d3c4f89c27778927255a0879f7b80 67614 Solution.lean","PASS byte-identical reassembly from the research archive"]}
+{"run":"formalization","index":51,"tool":"shell","exit":0,"duration":1540640,"out":["'Ping.no_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]","'Ping.admissible_V' depends on axioms: [propext, Classical.choice, Quot.sound]","'Ping.localized_of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]","'Ping.future_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]","pro.lean:4:7: error(lean.unknownIdentifier): Unknown constant `Real.integrable_i"]}

@@ -1,0 +1,170 @@
+\section{A nonnegative periodic potential in three dimensions}
+\label{sec:positive}
+
+We keep the drive on $I$ and change the exterior. An oscillatory
+nonnegative tail supports a square-integrable radial solution at
+one energy $k^2$. We arrange that the driven state matches this
+solution at all times, while no eigenfunction of any frozen operator
+can do so. A second, static shell outside $I$ controls all the higher
+angular momenta with a single parameter.
+
+\subsection{Interior and exterior at the selected energy}
+
+Keep $w_0$ from Section~\ref{sec:compact}. Fix a nonnegative smooth
+$h$ supported inside $(9,12)$, zero up to $19/2$ and equal to one
+on $[10,11]$. It may be taken to increase smoothly from zero to one
+on $[19/2,10]$ and decrease to zero before $12$. For $s\in[0,1]$
+and $0\le r\le R=13$ set
+\begin{equation}\label{eq:shellparameter}
+ w_s=w_0 e^{s h},\qquad A_s=w_s\sqrt{\rho},\qquad
+ V_s=k^2+A_s''/A_s+D .
+\end{equation}
+Choose $k>0$ once, independently of $s$, so that $k^2$ exceeds
+$1+\sup_{s,t,r}|A_s''/A_s+D|$ on this interior. The supremum is
+finite by periodicity and smoothness, with the quotient zero near
+the origin. Thus $V_s>0$. Near $R$ we have $A_s=1$ and $V_s=k^2$.
+
+For $r\ge R$ write $\eta=\chi(r-R)$ and solve
+\begin{align}
+ W&=(1-\eta)k^2+\eta\,\frac{16k}{r}(1-\sin 2\theta),\notag\\
+ \theta'&=k-(W/k)\sin^2\theta,\qquad
+ (\log B)'=\frac{W}{2k}\sin 2\theta,\qquad
+ \theta(R)=\pi/2,\quad B(R)=1 .\label{eq:prufer}
+\end{align}
+This smooth scalar angle equation has a global solution since its
+right side is bounded. The second equation then determines $B>0$.
+Set $V_s=W$ and $w_s=B\sin\theta$ on the exterior. The identities
+\[
+ w_s'=kB\cos\theta,\qquad -w_s''+Ww_s=k^2 w_s
+\]
+follow by differentiation. The extensions are smooth at $R$ by
+flatness of $\chi$ at zero, since the constant solution to the left
+has $\theta=\pi/2$, $B=1$. There is no division by $w_s$ at its
+exterior zeros. All derivatives of $W$ are bounded by differentiating
+\eqref{eq:prufer} successively. It is nonnegative and $O(r^{-1})$.
+The phase and amplitude method is related to the construction of
+embedded eigenvalues for slowly decaying one-dimensional potentials,
+as in \cite{Liu}. We give the needed tail analysis.
+
+If $\alpha(r)=a r+\beta(r)$, $a\ne0$ and $\beta'=O(1/r)$, the integral
+of $e^{i\alpha(r)}/r$ converges at infinity. Integrate $e^{iar}$ by
+parts since $(e^{i\beta}/r)'=O(r^{-2})$. Here
+$\theta'=k+O(1/r)$. For $r\ge R+1$,
+\[
+ (\log B)'=\frac8r\big(\sin 2\theta-\tfrac12+\tfrac12\cos4\theta\big).
+\]
+Thus $\log B+4\log r$ has a finite limit. In particular
+$w_s,w_s',w_s''=O(r^{-4})$.
+The wave \eqref{eq:radial} with $E=k^2$ and the exterior
+$u=e^{-ik^2t}w_s$ is an exact strong solution. The time-dependent
+part of its amplitude is confined to the two cells. After normalization
+the exterior mass is $O(r^{-7})$, and the regularity claimed for
+\eqref{eq:duhamel} follows as in the compact case.
+
+\subsection{Which energies can occur in the frozen spectrum?}
+
+Nonnegativity of $V_s$ excludes negative eigenvalues. A zero
+eigenvector would have zero gradient and hence vanish in $L^2$.
+For energy $p^2>0$ in channel $\ell$, put $\lambda=\ell(\ell+1)$.
+A real nonzero exterior solution can be written
+$u=C\sin\varphi$, $u'=p C\cos\varphi$ with $C>0$ and continuous
+angle, by uniqueness of the initial value problem. Differentiating
+gives
+\[
+ \varphi'=p-\frac{W+\lambda/r^2}{p}\sin^2\varphi,
+ \qquad (\log C)'=\frac{W+\lambda/r^2}{2p}\sin2\varphi.
+\]
+For $p\ne k$, the integral of the last expression converges.
+Indeed the centrifugal term is integrable and the remaining
+frequencies after product expansion are $2p$, $2(p-k)$ and
+$2(p+k)$, all nonzero, with phase derivative errors $O(1/r)$.
+Use the preceding integration by parts. Hence $C$ has a positive
+limit, excluding square integrability as in Lemma~\ref{lem:ode}.
+
+At $p=k$ the exterior space of square-integrable solutions in each
+channel has dimension at most one. Two such solutions have
+square-integrable derivatives on the tail, so their constant
+Wronskian vanishes along a sequence tending to infinity.
+In channel zero that space is spanned by $w_s$ there. Matching
+therefore requires $u'(R)=0$. The regular interior solution,
+written $u=A_s v$, satisfies
+\begin{equation}\label{eq:match}
+ -(P v')'+P(D+\lambda/r^2)v=0,\qquad P=A_s^2 .
+\end{equation}
+For $\lambda=0$, $v'(R)=0$ and the regular behavior at zero give
+$\int_0^R P(|v'|^2+D|v|^2)=0$. By Lemma~\ref{lem:drive} this
+forces $v=0$. This step holds for every $s$ and every phase.
+
+\subsection{Simultaneous exclusion in all higher channels}
+\label{sec:avoid}
+
+For $\ell\ge1$ we have $D+\lambda/r^2>0$ on $(0,R]$ by
+Lemma~\ref{lem:drive} and $D=0$ outside $I$. Near zero the regular
+solution of \eqref{eq:match} is proportional to $r^\ell$ since
+$P=r^2$. Choose the positive solution, which stays positive and
+increasing since $(P v')'=P(D+\lambda/r^2)v$. Normalize by $v(R)=1$.
+If the exterior square-integrable line does not exist, or has value
+zero at $R$, there is no match. Otherwise its logarithmic derivative
+at $R$ is a number $b_\ell$ independent of $s,t$. A match requires
+\[
+ m_\ell(s,t)=v'(R)=b_\ell ,
+\]
+since $A_s(R)=1$ and $A_s'(R)=0$.
+
+For $0<b\le R$ put
+\[
+ Q_{s,t;b}[z]=\int_0^b P\big(|z'|^2+(D+\lambda/r^2)|z|^2\big)\dd r .
+\]
+The solution minimizes this form at fixed value at $b$ among bounded
+piecewise smooth trials of finite energy used below. Subtract $v$,
+integrate the cross term by parts using \eqref{eq:match}, and note
+that $P v'\to0$ at zero. The minimum equals $P(b)v(b)v'(b)$.
+In particular $Q_{s,t;R}[v]=m_\ell(s,t)$.
+
+Suppose two parameter values $s_2>s_1$ allow a match in the same
+channel at possibly different times $t_2,t_1$. Use the normalized
+solution $v=v_2$ as trial in both forms. Then
+\begin{equation}\label{eq:contrast}
+ 0=m_\ell(s_2,t_2)-m_\ell(s_1,t_1)
+ \ \ge\ Q_{s_2,t_2;R}[v]-Q_{s_1,t_1;R}[v].
+\end{equation}
+Only the drive and the static shell contribute to the difference.
+On $I$, $|P_2-P_1|\le2\e$ and
+$|P_2D_2-P_1D_1|\le16\e\omega^2$. Since
+$16\omega^2\le\lambda/81$, the possible loss is bounded by
+\begin{align*}
+ 3\e\int_I (|v'|^2+\lambda r^{-2}|v|^2)\dd r
+ &\le12\e Q_{s_2,t_2;9}[v]
+ \le72\e\lambda v(9)^2 .
+\end{align*}
+In the first inequality $P_2\ge1/2$ on $I$ and
+$D_2+\lambda/r^2\ge\lambda/(2r^2)$. For the second, use the constant
+trial $v(9)$ on $[0,9]$. There $P_2=r^2$ up to $1$ and $P_2\le4$
+thereafter, so $\int_0^9 P_2/r^2\le5$ and
+$\int_0^9 P_2|D_2|\le48\e\omega^2\le\lambda$.
+
+On the static shell the difference is nonnegative. On $[10,11]$
+alone it is at least
+$2(s_2-s_1)\lambda v(10)^2/121$ since $h=1$ and $v$ is increasing.
+We need a uniform gain in passing from $9$ to $10$. The interval
+$[9,19/2]$ is free of both perturbations and $P=1$ there.
+The solution of $v''=\lambda v/r^2$ with the same value at $9$
+and zero slope there is
+\[
+ v(9)\left[\frac{\ell}{2\ell+1}(r/9)^{\ell+1}
+       +\frac{\ell+1}{2\ell+1}(9/r)^\ell\right].
+\]
+The actual slope at $9$ is nonnegative, so the actual solution is
+at least this large there. Thus
+$v(10)\ge v(19/2)\ge \frac13(19/18)^{\ell+1}v(9)$.
+Combining with \eqref{eq:contrast} bounds the diameter of the entire
+set of matching parameters for channel $\ell$, over all times, by
+\[
+ 39204\,\e\,(18/19)^{2\ell+2}.
+\]
+The sum over $\ell\ge1$ is less than $0.04$. Cover each nonempty
+set by the interval between its infimum and supremum. There is
+therefore a single $s\in[0,1]$ outside all these intervals. This
+proves part 3 of Theorem~\ref{thm:main}. The selection is existential
+and applies simultaneously to all times, with no countability
+assumption on the phases.

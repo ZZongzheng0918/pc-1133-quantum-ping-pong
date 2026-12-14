@@ -1,0 +1,115 @@
+\section{Two local oscillations with a uniform form estimate}
+\label{sec:drive}
+
+We work in the radial variable $r$ of a three-dimensional problem,
+after removing the factor $1/r$ from a radial wave. The two periodic
+examples share the same dynamics on $I=[3,9]$, of length $L=6$.
+The aim is equivalent to excluding an exact match of boundary data
+at a prescribed energy. We establish a strictly positive quadratic
+form on $I$ without imposing boundary conditions.
+
+\subsection{Density and phase}
+
+Take a nonzero, smooth, odd $g$ supported inside $(-1,1)$ with
+\begin{equation}\label{eq:g}
+ \int z g(z)\dd z=0,\qquad
+ \|g\|_\infty,\|g'\|_\infty\le1,\qquad
+ G=\int g^2\ge1/500 .
+\end{equation}
+Here and below the integrals of compactly supported profiles are on
+the line. For specificity let $T(z)=(1/5-|z|)_+$ and let
+\[
+ g_0(z)=T(z-1/4)-T(z+1/4)
+       -\tfrac13\big(T(z-3/4)-T(z+3/4)\big).
+\]
+Convolve $g_0$ with an even, smooth nonnegative mollifier of mass one
+supported on $[-1/40,1/40]$, for example a normalized
+$\exp(-1/(1-1600 z^2))$ inside that interval and zero outside.
+The four tents have disjoint supports, slopes of modulus at most one
+and cancelling first moments. Convolution preserves these moment
+conditions and the Lipschitz bound. On $|z-1/4|\le1/10$ we have
+$g\ge3/40$, and the reflected interval gives the same contribution
+to $G$. Thus $G\ge(2/5)(3/40)^2>1/500$.
+
+Set
+\[
+ a_1=9/2,\quad a_2=15/2,\qquad
+ f_1(t)=\e\cos(\omega t),\quad f_2(t)=\e\sin(\omega t),
+ \qquad \e=10^{-7},\quad \omega=10^{-5}.
+\]
+The small numbers simplify the uniform estimates. They are not
+optimized. For $|s|\le1/2$ define
+\[
+ \Phi(s,z)=-\frac12\int_{-\infty}^z\frac{g(y)}{1+s g'(y)}\dd y .
+\]
+Oddness of the integrand ensures that $\Phi$ vanishes on both sides
+of the cell. With a dot denoting a time derivative, use
+\begin{align}
+ \rho(t,r)&=1+\sum_{j=1}^2 f_j(t)g'(r-a_j),&
+ S(t,r)&=\sum_{j=1}^2\dot f_j(t)\Phi(f_j(t),r-a_j),\label{eq:pump}\\
+ D(t,r)&=-S_t-S_r^2 .\notag
+\end{align}
+The cells are disjoint. In cell $j$, $2\rho S_r=-\dot f_j g(r-a_j)$.
+Thus $\rho_t+2(\rho S_r)_r=0$ exactly, $1/2\le\rho\le3/2$ and
+$\int_I(\rho-1)=0$. Both $\rho-1$ and $S$ vanish off the cells.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{cells.pdf}
+\caption{Left, the profile generating each cell. Right, the two
+normalized amplitudes and the sum of their squared normalized
+velocities, which is one at every phase. The diagram uses the
+construction in \eqref{eq:g}--\eqref{eq:pump}.}
+\end{figure}
+
+\subsection{Why the two phases matter}
+
+\begin{lemma}\label{lem:drive}
+For every $t$ we have $|D|\le5\e\omega^2$ and
+$\int_I\rho D\ge G\e^2\omega^2/12$. For every complex $v\in H^1(I)$,
+writing $c=L^{-1}\int_I v$, we have
+\begin{equation}\label{eq:coercive}
+ \int_I \rho\big(|v'|^2+D|v|^2\big)
+ \ \ge\ \tfrac14\int_I |v'|^2
+      +\frac{G\e^2\omega^2}{24}|c|^2 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+On $|s|\le1/2$, the bounds for $\Phi,\Phi_s,\Phi_{ss}$ are $2,4,16$
+by differentiation. Hence $|S_t|\le(2\e+4\e^2)\omega^2$ and
+$|S_r|\le\e\omega$. In particular $|\rho D|\le8\e\omega^2$.
+
+Put $J=\int_I \rho S$. By the continuity equation and integration
+by parts,
+\begin{equation}\label{eq:work}
+ \int_I\rho D=\int_I\rho S_r^2-\dot J,\qquad
+ \int_I\rho S_r^2=\sum_{j=1}^2\frac{\dot f_j^2}{4}
+              \int\frac{g^2}{1+f_j g'}\ge\frac{G}{6}\e^2\omega^2 .
+\end{equation}
+To bound the total derivative let
+$P(s)=\int(1+s g'(z))\Phi(s,z)\dd z$.
+Then $P(0)=\frac12\int z g(z)\dd z=0$ and $|P''|\le64$.
+Moreover
+\[
+ J=\sum_j\dot f_j P(f_j),\qquad
+ \sum_j f_j\dot f_j=0,\qquad \sum_j\dot f_j^2=\e^2\omega^2 .
+\]
+We may subtract $P'(0)f_j$ from $P(f_j)$ before differentiating
+the sum. The remainder and its derivative in $s$ are bounded by
+$32s^2$ and $64|s|$. Consequently
+$|\dot J|\le192\e^3\omega^2\le G\e^2\omega^2/12$.
+This yields the stated uniform lower bound on the mean. With a single
+sinusoid the positive term in \eqref{eq:work} would vanish at turning
+points.
+
+Finally let $B=\|v'\|_{L^2(I)}$. Since
+$\|v-c\|_\infty\le\sqrt L B$, the left side of \eqref{eq:coercive}
+is at least
+\[
+ \left(\tfrac12-8L^2\e\omega^2\right)B^2
+ -16L^{3/2}\e\omega^2 |c|B+\frac{G\e^2\omega^2}{12}|c|^2 .
+\]
+The mixed term costs at most $B^2/8+512L^3\e^2\omega^4|c|^2$.
+Use $8L^2\e\omega^2\le1/8$ and
+$512L^3\omega^2\le G/24$ to conclude.
+\end{proof}
